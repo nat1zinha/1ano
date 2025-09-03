@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe4e1, #b22222);
+  color: #333;
+  line-height: 1.6;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+
+header {
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  font-family: 'Parisienne', cursive;
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.3em;
+}
+
+.card {
+  background: #fff5f5;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  max-width: 900px;
+}
+
+.historia p {
+  margin-bottom: 15px;
+  text-align: justify;
+  font-size: 1.1em;
+}
+
+.quiz-intro {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.mini-texto {
+  font-size: 1.3em;
+  color: #800000;
+  margin-bottom: 15px;
+}
+
+.botao-index {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.botao-index .btn {
+  padding: 15px 30px;
+  background: #b22222;
+  color: #fff5f5;
+  text-decoration: none;
+  font-size: 1.3em;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.botao-index .btn:hover {
+  background: #800000;
+  transform: scale(1.05);
+}
+.fotos-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.foto {
+  width: 45%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  object-fit: cover;
+}
